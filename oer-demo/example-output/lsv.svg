@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182b36">
+<text x="94" y="29" font-size="20" font-weight="bold">OER polarization · synthetic dataset</text>
+<text x="94" y="48" font-size="12" fill="#536b78">Geometric current density; acquired row order preserved</text>
+<line x1="94.00" y1="76" x2="94.00" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="414.00" x2="726" y2="414.00" stroke="#e2e8eb"/>
+<text x="94.00" y="436" font-size="12" text-anchor="middle">1.332</text>
+<text x="84" y="418.00" font-size="12" text-anchor="end">-1.915</text>
+<line x1="220.40" y1="76" x2="220.40" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="346.40" x2="726" y2="346.40" stroke="#e2e8eb"/>
+<text x="220.40" y="436" font-size="12" text-anchor="middle">1.419</text>
+<text x="84" y="350.40" font-size="12" text-anchor="end">5.951</text>
+<line x1="346.80" y1="76" x2="346.80" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="278.80" x2="726" y2="278.80" stroke="#e2e8eb"/>
+<text x="346.80" y="436" font-size="12" text-anchor="middle">1.506</text>
+<text x="84" y="282.80" font-size="12" text-anchor="end">13.82</text>
+<line x1="473.20" y1="76" x2="473.20" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="211.20" x2="726" y2="211.20" stroke="#e2e8eb"/>
+<text x="473.20" y="436" font-size="12" text-anchor="middle">1.592</text>
+<text x="84" y="215.20" font-size="12" text-anchor="end">21.68</text>
+<line x1="599.60" y1="76" x2="599.60" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="143.60" x2="726" y2="143.60" stroke="#e2e8eb"/>
+<text x="599.60" y="436" font-size="12" text-anchor="middle">1.679</text>
+<text x="84" y="147.60" font-size="12" text-anchor="end">29.55</text>
+<line x1="726.00" y1="76" x2="726.00" y2="414" stroke="#e2e8eb"/>
+<line x1="94" y1="76.00" x2="726" y2="76.00" stroke="#e2e8eb"/>
+<text x="726.00" y="436" font-size="12" text-anchor="middle">1.766</text>
+<text x="84" y="80.00" font-size="12" text-anchor="end">37.41</text>
+<rect x="94" y="76" width="632" height="338" fill="none" stroke="#526775"/>
+<text x="410" y="473" text-anchor="middle" font-size="14">Potential / V vs RHE</text>
+<text transform="translate(24 245) rotate(-90)" text-anchor="middle" font-size="14">j / mA cm⁻²</text>
+<line x1="94" y1="311.60" x2="726" y2="311.60" stroke="#91a1a9" stroke-dasharray="4 5"/>
+<polyline points="133.54,393.25 250.09,376.06 337.51,354.57 395.79,320.20 454.07,303.01 570.63,225.66 687.19,96.75" fill="none" stroke="#728390" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="96" x2="123" y1="64" y2="64" stroke="#728390" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="128" y="68" font-size="12">Before extra iR</text>
+<polyline points="132.81,393.25 246.45,376.06 330.23,354.57 382.68,320.20 438.05,303.01 541.49,225.66 636.20,96.75" fill="none" stroke="#087f80" stroke-width="2.6"/>
+<line x1="266" x2="293" y1="64" y2="64" stroke="#087f80" stroke-width="2.6"/>
+<text x="298" y="68" font-size="12">After extra iR</text>
+<circle cx="410.36" cy="311.60" r="5" fill="#087f80" stroke="white" stroke-width="1.5"/>
+<text x="94" y="495" font-size="12">Target: 10 mA/cm² · η = 319.16 mV (interpolated)</text>
+</g></svg>
