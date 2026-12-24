@@ -1,0 +1,33 @@
+{
+  "demonstrator": true,
+  "assumptions": [
+    "25 C nominal RHE conversion",
+    "anodic current positive",
+    "geometric surface area",
+    "constant additional iR correction is simplified; not validated for real dynamic measurements"
+  ],
+  "parameters": {
+    "area_cm2": 0.2,
+    "reference": "SHE-offset",
+    "input_ir_state": "uncorrected",
+    "target_mA_cm2": 10.0,
+    "ph": 1.0,
+    "ref_vs_she_V": 0.2,
+    "ru_ohm": 10.0,
+    "ir_fraction": 0.5,
+    "equilibrium_V": 1.23
+  },
+  "row_count": 7,
+  "target": {
+    "status": "interpolated",
+    "target_j_mA_cm2": 10.0,
+    "candidate_count": 1,
+    "input_row_indices_zero_based": [
+      3,
+      4
+    ],
+    "E_RHE_V_before_additional_ir": 1.55916,
+    "E_RHE_V_after_additional_ir": 1.54916,
+    "eta_mV_after_additional_ir": 319.1600000000001
+  }
+}
